@@ -1,8 +1,0 @@
-description="Opens external Shaarli links in a new tab, with same-window exceptions, forced-new-tab overrides, focus behaviour and opt-out support."
-version="0.4.0"
-parameters="AE_UE_ENABLED;AE_UE_EXCEPTIONS;AE_UE_FORCE_NEW_TAB;AE_UE_NEW_TAB_FOCUS;AE_UE_RESPECT_EXPLICIT_TARGETS"
-parameter.AE_UE_ENABLED="Enable behaviour while the plugin itself is active. on or off (1/true/yes and 0/false/no are accepted). Default: on"
-parameter.AE_UE_EXCEPTIONS="Comma-separated same-window exceptions. Supports domains, hosts with ports, URL patterns and wildcards. Examples: example.org, *.example.com, https://docs.example.net/manual/*, kb.example.net/articles/*, localhost:8080"
-parameter.AE_UE_FORCE_NEW_TAB="Comma-separated URLs/domains that must open in a new tab even if they also match the exception list. Supports the same pattern syntax. Examples: example.org/downloads/*, https://docs.example.net/private/*, *.example.com/export/*"
-parameter.AE_UE_NEW_TAB_FOCUS="New-tab focus behaviour: browser, current or new. Use browser for normal target=_blank handling, current to try to keep Shaarli focused, or new to try to focus the opened tab. Default: browser"
-parameter.AE_UE_RESPECT_EXPLICIT_TARGETS="Do not override links that already have a target attribute. on or off (1/true/yes and 0/false/no are accepted). Default: off"
