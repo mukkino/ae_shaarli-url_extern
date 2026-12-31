@@ -4,7 +4,7 @@ Configurable external-link target plugin for Shaarli v0.16.x.
 
 This version opens external links in a new tab, allows selected URLs to stay in the same tab, allows selected URLs to force new-tab behaviour even when they also match the exception list, and lets you choose the preferred focus behaviour.
 
-Fabio Lichinchi (mukka), https://alterego.cc/, 13th of June 2026
+Fabio Lichinchi (mukka), https://alterego.cc/wp/software/ae_shaarli-url_extern/, 13th of June 2026
 
 ## Install
 
