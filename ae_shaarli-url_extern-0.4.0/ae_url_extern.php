@@ -4,7 +4,7 @@
  *
  * Version 0.4.0
  *
- * Fabio Lichinchi (mukka) - https://alterego.cc/
+ * Fabio Lichinchi (mukka) - https://alterego.cc/wp/software/ae_shaarli-url_extern/
  *
  * Configurable external-link target plugin for Shaarli 0.16.x to 0.18.x.
  *
