@@ -9,8 +9,6 @@ A configurable external-link management plugin for **Shaarli v0.16.x to v0.18.x*
 
 By default, external links open in a new tab while internal Shaarli links retain their normal behaviour. You can define exceptions, force specific URLs to open in new tabs, customise tab focus preferences and preserve existing link targets.
 
-Developed by **Fabio Lichinchi (mukka)**.
-
 🌐 [Official Project Page](https://alterego.cc/wp/software/ae_shaarli-url_extern/) · [Releases](https://github.com/mukkino/ae_shaarli-url_extern/releases) · [Report an Issue](https://github.com/mukkino/ae_shaarli-url_extern/issues)
 
 ---
@@ -580,24 +578,3 @@ Please [open an issue](https://github.com/mukkino/ae_shaarli-url_extern/issues) 
 - Relevant browser console errors
 
 Remove any sensitive information, private URLs or credentials before submitting your report.
-
-## 🔗 Related Links
-
-- [Official AE URL Extern Project Page](https://alterego.cc/wp/software/ae_shaarli-url_extern/)
-- [Download the Latest Release](https://github.com/mukkino/ae_shaarli-url_extern/releases/latest)
-- [GitHub Repository](https://github.com/mukkino/ae_shaarli-url_extern)
-- [Shaarli Documentation](https://shaarli.readthedocs.io/)
-- [Shaarli on GitHub](https://github.com/shaarli/Shaarli)
-- [AlterEgo.cc](https://alterego.cc/)
-
-## 📄 License
-
-This project is released under [The Unlicense](LICENSE).
-
-Free to use, modify, distribute and integrate into your own projects.
-
----
-
-**AE URL Extern for Shaarli**  
-Developed by [Fabio Lichinchi (mukka)](https://github.com/mukkino)  
-[AlterEgo.cc](https://alterego.cc/wp/software/ae_shaarli-url_extern/) · 2026
